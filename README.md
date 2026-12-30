@@ -29,8 +29,6 @@ Como parte de la preparación de este portafolio a partir de la memoria académi
 
 ## Estructura del repositorio
 - `diagramas/` — planos y topologías limpias (PNG/PDF).
-- `tablas/` — asignación de puertos por switch y direccionamiento de gestión.
-- `configs/` — extractos de referencia en Cisco IOS (sin credenciales reales).
 - `*.pkt` — topología de simulación en Cisco Packet Tracer.
 
 ## Contexto académico
