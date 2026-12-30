@@ -1,0 +1,30 @@
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporales, respaldos y borradores locales
+*.tmp
+*.bak
+*.log
+~$*
+*.orig
+
+# Posibles secretos / credenciales / llaves
+*.pem
+*.key
+*.crt
+.env
+.env.*
+secrets.*
+
+# Archivos de trabajo pesados si no quieres subirlos al repo
+# (borra el # de la línea que quieras ignorar)
+# *.pkt
+# *.zip
