@@ -23,8 +23,3 @@ desktop.ini
 .env
 .env.*
 secrets.*
-
-# Archivos de trabajo pesados si no quieres subirlos al repo
-# (borra el # de la línea que quieras ignorar)
-# *.pkt
-# *.zip
